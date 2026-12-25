@@ -38,7 +38,7 @@
   "dependencies": {
     "@tanstack/react-virtual": "3.15.4",
     "highlight.js": "^11.13.0",
-    "lucide-react": "^1.94.0",
+    "lucide-react": "^1.95.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
